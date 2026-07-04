@@ -1,3 +1,6 @@
-[submodule "lib/lib/GyverSegment"]
-	path = lib/lib/GyverSegment
+[submodule "lib/GyverSegment"]
+	path = lib/GyverSegment
 	url = https://github.com/GyverLibs/GyverSegment.git
+[submodule "lib/GyverIO"]
+	path = lib/GyverIO
+	url = https://github.com/GyverLibs/GyverIO.git
